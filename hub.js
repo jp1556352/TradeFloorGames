@@ -205,7 +205,7 @@
 
   /* -------------------------- Placeholder launches ------------------------- */
   /*
-   * None of the three regular games have routes yet. Clicking their launch button:
+   * Only games awaiting routes use data-launch. Clicking a placeholder button:
    *   1. shows a dismissible status banner naming the selected game,
    *   2. marks that card as selected,
    *   3. dispatches a `hub:game-selected` event on document for easy wiring.
