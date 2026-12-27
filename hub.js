@@ -1,7 +1,7 @@
 /* ==========================================================================
-   VentureEmpire Game Hub — "Pick Your Complexity"
+   TradeFloorGames Game Hub — "Pick Your Complexity"
    Handles complexity filtering, results feedback and placeholder game launches.
-   Vanilla JS, no dependencies. Cards live in hub.html and are discovered by
+   Vanilla JS, no dependencies. Cards live in index.html and are discovered by
    their data attributes, so adding a game only needs another <article>.
    ========================================================================== */
 
