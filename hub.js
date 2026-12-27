@@ -12,11 +12,7 @@
   const FILTER_META = {
     all: {
       title: "All games",
-      description: "From a 60-second pricing round to a multi-session empire. Pick a lane or dive straight into the flagship."
-    },
-    casual: {
-      title: "Quick & Casual",
-      description: "One quick, focused round. Perfect for a spare minute \u2014 no setup and no menus."
+      description: "From a single shop to a multi-session empire. Pick a lane or dive straight into the flagship."
     },
     light: {
       title: "Light Management",
@@ -209,7 +205,7 @@
 
   /* -------------------------- Placeholder launches ------------------------- */
   /*
-   * None of the three quick games have routes yet. Clicking their launch button:
+   * None of the three regular games have routes yet. Clicking their launch button:
    *   1. shows a dismissible status banner naming the selected game,
    *   2. marks that card as selected,
    *   3. dispatches a `hub:game-selected` event on document for easy wiring.
